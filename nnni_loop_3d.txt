@@ -1,0 +1,83 @@
+run_loop_3d start: 26-Nov-2026 08:53:49
+platform: MATLAB 9.12.0.1956245 (R2022a) Update 2
+maxNumCompThreads = 1
+nnni_loop_solve: tol = 1e-14 (eq:eta), maxout = 30, inner tol = 1e-12, maxit = 200, W at k = 0: robin (cut = cut coupling at every k; robin = eq:W at k = 0 only), cert = 0
+
+=== tab:3daniso (N-NNI loop): N = 32, Gamma = 1 ===
+  N Gamma  K Rphi  R0     nZ   R |      lam_ref    eta_hat      eta_1    eta_ref out Nwt  inn pol |      gap0  lf mono      minm | mt cv |    setup    inner   refine    total
+ 32     1  0    1   1  15952   1 |    1.8502975  2.630e-14  1.455e-17  1.455e-17   1   1    4   0 |  -2.2e-14   1    1  1.00e+00 |  1  1 |     1.57     0.70     0.49     2.77
+      ohist  0    1  15952   4 | +1.767050e+00 NaN       NaN  -- |  2.6e-14 ->  1.5e-17 | 1.850297540520 | 0 | +2.5e-14
+      stop: eta<tol
+ 32     1  1    2   2  14824   2 |    2.8006485  2.239e-14  1.191e-17  1.191e-17   1   1    4   0 |  -2.8e-14   1    1  5.00e-01 |  1  1 |     1.62     0.33     0.74     2.70
+      ohist  0    2  14824   4 | +2.736727e+00 NaN       NaN  -- |  2.2e-14 ->  1.2e-17 | 2.800648504489 | 0 | +3.0e-14
+      stop: eta<tol
+ 32     1  2    2   2  14844   2 |    2.9869725  2.422e-14  1.080e-17  1.080e-17   1   1    4   0 |  -2.3e-14   1    1  5.00e-01 |  1  1 |     1.62     0.32     0.76     2.70
+      ohist  0    2  14844   4 | +2.923085e+00 NaN       NaN  -- |  2.4e-14 ->  1.1e-17 | 2.986972517031 | 0 | +3.1e-14
+      stop: eta<tol
+ 32     1  3    2   2  14760   2 |    3.1706014  2.351e-14  1.217e-17  1.217e-17   1   1    4   0 |  -3.2e-14   1    1  5.00e-01 |  1  1 |     1.66     0.31     0.75     2.73
+      ohist  0    2  14760   4 | +3.106784e+00 NaN       NaN  -- |  2.4e-14 ->  1.2e-17 | 3.170601435083 | 0 | +2.4e-14
+      stop: eta<tol
+
+=== tab:3daniso (N-NNI loop): N = 64, Gamma = 1 ===
+  N Gamma  K Rphi  R0     nZ   R |      lam_ref    eta_hat      eta_1    eta_ref out Nwt  inn pol |      gap0  lf mono      minm | mt cv |    setup    inner   refine    total
+ 64     1  0    1   1 147752   1 |    1.8714567  2.441e-14  3.828e-17  3.828e-17   1   1    4   0 |  -4.9e-14   1    1  1.00e+00 |  1  1 |   101.37    44.99    39.58   186.00
+      ohist  0    1 147752   4 | +1.791629e+00 NaN       NaN  -- |  2.4e-14 ->  3.8e-17 | 1.871456718554 | 0 | +4.3e-14
+      stop: eta<tol
+ 64     1  1    2   2 139534   2 |    2.8449982  2.079e-14  3.248e-17  3.248e-17   1   1    4   0 |  -4.0e-14   1    1  5.00e-01 |  1  1 |   101.95    17.59    37.25   156.86
+      ohist  0    2 139534   4 | +2.783996e+00 NaN       NaN  -- |  2.1e-14 ->  3.2e-17 | 2.844998193152 | 0 | +4.4e-14
+      stop: eta<tol
+ 64     1  2    2   2 138911   2 |    3.0415781  2.118e-14  2.930e-17  2.930e-17   1   1    4   0 |  -4.0e-14   1    1  5.00e-01 |  1  1 |   102.43    16.40    38.14   157.04
+      ohist  0    2 138911   4 | +2.980621e+00 NaN       NaN  -- |  2.1e-14 ->  2.9e-17 | 3.041578123501 | 0 | +4.8e-14
+      stop: eta<tol
+ 64     1  3    2   2 139015   2 |    3.2375513  2.151e-14  3.076e-17  3.076e-17   1   1    4   0 |  -5.0e-14   1    1  5.00e-01 |  1  1 |   102.01    13.40    37.87   153.35
+      ohist  0    2 139015   4 | +3.176622e+00 NaN       NaN  -- |  2.2e-14 ->  3.1e-17 | 3.237551316062 | 0 | +3.7e-14
+      stop: eta<tol
+tab:cost 3D rows = the K = 1 rows above (setup, inner, refine, total).
+
+=== fig:nodal3d (N-NNI loop): N = 48, K = 1, Gamma = 1 ===
+  N Gamma  K Rphi  R0     nZ   R |      lam_ref    eta_hat      eta_1    eta_ref out Nwt  inn pol |      gap0  lf mono      minm | mt cv |    setup    inner   refine    total
+ 48     1  1    2   2  56239   2 |    2.8334450  2.224e-14  2.325e-17  2.325e-17   1   1    4   0 |  -3.8e-14   1    1  5.00e-01 |  1  1 |    19.23     2.80    10.91    32.97
+      ohist  0    2  56239   4 | +2.771703e+00 NaN       NaN  -- |  2.2e-14 ->  2.3e-17 | 2.833445029632 | 0 | +2.8e-14
+      stop: eta<tol
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set
+'ContentType' to 'image' for better performance. <a href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+wrote nodal3d_loop.pdf
+
+=== Sec. 6.3 (N-NNI loop): N = 32, Gamma = 10 ===
+  N Gamma  K Rphi  R0     nZ   R |      lam_ref    eta_hat      eta_1    eta_ref out Nwt  inn pol |      gap0  lf mono      minm | mt cv |    setup    inner   refine    total
+ 32    10  0    1   1  15952   1 |    2.3872830  5.642e-14  3.782e-17  3.782e-17   1   1    6   0 |  -2.2e-14   1    1  1.00e+00 |  1  1 |     1.65     1.02     0.47     3.15
+      ohist  0    1  15952   6 | +1.767050e+00 NaN       NaN  -- |  5.6e-14 ->  3.8e-17 | 2.387282978761 | 0 | +2.5e-14
+      stop: eta<tol
+ 32    10  1    2   2  14824   2 |    3.2517112  4.097e-14  4.835e-17  4.835e-17   1   1    5   0 |  -2.8e-14   1    1  5.00e-01 |  1  1 |     1.63     0.43     0.95     3.02
+      ohist  0    2  14824   5 | +2.736727e+00 NaN       NaN  -- |  4.1e-14 ->  4.8e-17 | 3.251711188237 | 0 | +1.2e-13
+      stop: eta<tol
+ 32    10  2    2   2  14844   2 |    3.4342167  4.517e-14  5.374e-17  5.374e-17   1   1    5   0 |  -2.3e-14   1    1  5.00e-01 |  1  1 |     1.63     0.41     0.72     2.78
+      ohist  0    2  14844   5 | +2.923085e+00 NaN       NaN  -- |  4.5e-14 ->  5.4e-17 | 3.434216652316 | 0 | +8.0e-13
+      stop: eta<tol
+ 32    10  3    2   2  14760   2 |    3.6142055  4.447e-14  3.290e-17  3.290e-17   1   1    5   0 |  -3.2e-14   1    1  5.00e-01 |  1  1 |     1.68     0.39     0.77     2.85
+      ohist  0    2  14760   5 | +3.106784e+00 NaN       NaN  -- |  4.4e-14 ->  3.3e-17 | 3.614205472911 | 0 | +9.7e-13
+      stop: eta<tol
+
+=== Sec. 6.3 (N-NNI loop): N = 32, Gamma = 100 ===
+  N Gamma  K Rphi  R0     nZ   R |      lam_ref    eta_hat      eta_1    eta_ref out Nwt  inn pol |      gap0  lf mono      minm | mt cv |    setup    inner   refine    total
+ 32   100  0    1   1  15952   1 |    4.5514149  9.387e-13  1.250e-16  1.250e-16   1   1    8   0 |  -2.2e-14   1    1  1.00e+00 |  1  1 |     1.57     1.28     0.47     3.33
+      ohist  0    1  15952   8 | +1.767050e+00 NaN       NaN  -- |  9.4e-13 ->  1.2e-16 | 4.551414868361 | 0 | +2.2e-14
+      stop: eta<tol
+ 32   100  1    2   2  14824   2 |    5.2778129  5.013e-13  1.696e-16  1.696e-16   1   1    8   0 |  -2.8e-14   1    1  5.00e-01 |  1  1 |     1.57     0.63     0.46     2.67
+      ohist  0    2  14824   8 | +2.736727e+00 NaN       NaN  -- |  5.0e-13 ->  1.7e-16 | 5.277812865384 | 0 | +3.4e-14
+      stop: eta<tol
+ 32   100  2    2   2  14844   2 |    5.4321827  5.744e-13  1.650e-16  1.650e-16   1   1    8   0 |  -2.3e-14   1    1  5.00e-01 |  1  1 |     1.59     0.61     0.46     2.67
+      ohist  0    2  14844   8 | +2.923085e+00 NaN       NaN  -- |  5.7e-13 ->  1.6e-16 | 5.432182743492 | 0 | +3.6e-14
+      stop: eta<tol
+ 32   100  3    2   2  14760   2 |    5.5867304  5.821e-13  2.011e-16  2.011e-16   1   1    8   0 |  -3.2e-14   1    1  5.00e-01 |  1  1 |     1.61     0.58     0.97     3.17
+      ohist  0    2  14760   8 | +3.106784e+00 NaN       NaN  -- |  5.8e-13 ->  2.0e-16 | 5.586730439210 | 0 | +2.6e-14
+      stop: eta<tol
+
+Columns: R0 = blocks at k = 0, nZ = |Z| at k = 0, out = outer iterations, inn = inner
+steps (all outer iterations), Nwt = bordered Newton steps in total (table column "Newton"),
+pol = polish steps (in Nwt), eta_hat / eta_1 = first inner output / after the first Newton
+step, gap0 = lambda^(0) - (lamt + f(0)), lf = first l with lambda^(l) > lamt + f(0), mono,
+minm = min_i h^3|v_i|^2: first inner phase; mt = def:Kth match with phi_K; cv = eta_ref < tol;
+times: setup = H + eigs, inner = partition + cut W + inner phases, refine = Newton, total.
+
+run_loop_3d end: 26-Nov-2026 09:05:55
