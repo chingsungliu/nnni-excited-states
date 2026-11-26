@@ -34,18 +34,18 @@ run with an option, for example `run_loop_2d(struct('parts','A'))`.
 | Table 5.1 | `run_loop_1d` (R) | `nnni_loop_1d.txt` |
 | Table 5.2 | `run_loop_1d` (C) | `nnni_loop_1d.txt` |
 | Table 5.3 | `run_loop_1d` (H) | `nnni_loop_1d.txt` |
-| Example 5.1, times for K = 1 (text) | `run_loop_1d` (T) | `nnni_loop_1d.txt` |
 | Example 5.3 (results in the text), Figure 5.1 | `run_loop_2d` (G) | `nnni_loop_2d.txt`, `nodal_states_loop.pdf` |
 | Table 5.4, Example 5.4 with Gamma = 10, 100 | `run_loop_3d` (A, C) | `nnni_loop_3d.txt` |
 | Figure 5.2 | `run_loop_3d` (B) | `nnni_loop_3d.txt`, `nodal3d_loop.pdf` |
 | Table 5.5, N-NNI columns | `run_loop_2d` (A) | `nnni_loop_2d.txt` |
 | Table 5.5, Newton columns | `run_loop_2d` (P) | `nnni_loop_2d.txt` |
-| Times after Table 5.5 (text) | `run_loop_2d` (A, P) | `nnni_loop_2d.txt` |
 | Table 5.6, Gaussian columns | `run_loop_revision` (A, "summary A") | `nnni_loop_revision.txt` |
 | Table 5.6, ring columns | `run_loop_revision` (C, "summary C") | `nnni_loop_revision.txt` |
 
 In the logs, `out` is the number of outer iterations, `inn` the number of inner steps, and
-"damped" denotes Newton's method with backtracking.
+"damped" denotes Newton's method with backtracking.  The column "Time" of Table 5.1 is `t_tot` in
+`nnni_loop_1d.txt`, and the columns "Time" of Table 5.5 are `time`, `t_pl` and `t_dmp` in
+`nnni_loop_2d.txt`.
 
 ## Main functions
 
