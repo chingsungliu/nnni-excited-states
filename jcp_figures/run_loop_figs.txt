@@ -1,0 +1,33 @@
+run_loop_figs start: 15-Dec-2026 09:26:23
+platform: MATLAB 9.12.0.1956245 (R2022a) Update 2
+maxNumCompThreads = 1
+highK K= 10 R= 11 lam_ref=3.2552536 eta_hat=9.232e-16 eta_ref=6.012e-17 outer=1 inner=3
+   inner lam(l), k=0: 2.332464953226303e+00 3.214297167427334e+00 3.255168180765542e+00 3.255253438100724e+00 
+highK K= 50 R= 51 lam_ref=51.0751317 eta_hat=3.724e-15 eta_ref=5.974e-17 outer=1 inner=4
+   inner lam(l), k=0: 5.013835951128126e+01 5.107295539904220e+01 5.107512997500490e+01 5.107513082861635e+01 5.107513150528134e+01 
+highK K=100 R=101 lam_ref=197.5775917 eta_hat=9.588e-15 eta_ref=6.012e-17 outer=1 inner=4
+   inner lam(l), k=0: 1.966402766783013e+02 1.975770328423737e+02 1.975775892193002e+02 1.975775910195422e+02 1.975775912409975e+02 
+rate N=    4096 lam_ref=2.7510109 eta_hat=8.555e-06 eta_1=2.212e-08 eta_ref=6.143e-17 outer=4
+   outer k=0 eta_hat=8.555e-06 eta=2.212e-08
+   outer k=1 eta_hat=1.185e-06 eta=3.629e-10
+   outer k=2 eta_hat=2.322e-08 eta=9.935e-14
+   outer k=3 eta_hat=6.370e-12 eta=6.143e-17
+rate N=   16384 lam_ref=2.7510165 eta_hat=1.092e-06 eta_1=1.384e-09 eta_ref=6.217e-17 outer=4
+   outer k=0 eta_hat=1.092e-06 eta=1.384e-09
+   outer k=1 eta_hat=1.681e-07 eta=2.270e-11
+   outer k=2 eta_hat=3.069e-09 eta=6.215e-15
+   outer k=3 eta_hat=8.504e-13 eta=6.217e-17
+rate N=   65536 lam_ref=2.7510168 eta_hat=1.625e-07 eta_1=8.648e-11 eta_ref=6.303e-17 outer=4
+   outer k=0 eta_hat=1.625e-07 eta=8.648e-11
+   outer k=1 eta_hat=2.387e-08 eta=1.419e-12
+   outer k=2 eta_hat=3.392e-10 eta=3.928e-16
+   outer k=3 eta_hat=8.821e-14 eta=6.303e-17
+rate N=  262144 lam_ref=2.7510168 eta_hat=1.904e-08 eta_1=5.405e-12 eta_ref=7.369e-17 outer=3
+   outer k=0 eta_hat=1.904e-08 eta=5.405e-12
+   outer k=1 eta_hat=2.352e-09 eta=8.866e-14
+   outer k=2 eta_hat=4.688e-11 eta=7.369e-17
+rate N= 1048576 lam_ref=2.7510168 eta_hat=2.073e-09 eta_1=3.378e-13 eta_ref=7.026e-17 outer=3
+   outer k=0 eta_hat=2.073e-09 eta=3.378e-13
+   outer k=1 eta_hat=2.696e-10 eta=5.541e-15
+   outer k=2 eta_hat=4.182e-12 eta=7.026e-17
+run_loop_figs end: 15-Dec-2026 09:26:43

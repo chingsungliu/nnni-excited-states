@@ -1,0 +1,22 @@
+run_loop_3d start: 15-Dec-2026 09:31:41
+platform: MATLAB 9.12.0.1956245 (R2022a) Update 2
+maxNumCompThreads = 1
+nnni_loop_solve: tol = 1e-14 (eq:eta), maxout = 30, inner tol = 1e-12, maxit = 200, W at k = 0: robin (cut = cut coupling at every k; robin = eq:W at k = 0 only), cert = 0
+
+=== fig:nodal3d (N-NNI loop): N = 48, K = 1, Gamma = 1 ===
+  N Gamma  K Rphi  R0     nZ   R |      lam_ref    eta_hat      eta_1    eta_ref out Nwt  inn pol |      gap0  lf mono      minm | mt cv |    setup    inner   refine    total
+ 48     1  1    2   2  56239   2 |    2.8334450  2.224e-14  2.325e-17  2.325e-17   1   1    4   0 |  -3.8e-14   1    1  5.00e-01 |  1  1 |    19.72     2.76    10.61    33.12
+      ohist  0    2  56239   4 | +2.771703e+00 NaN       NaN  -- |  2.2e-14 ->  2.3e-17 | 2.833445029632 | 0 | +2.8e-14
+      stop: eta<tol
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set
+'ContentType' to 'image' for better performance. <a href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+wrote /Users/csliu/Claude/jcp_figs/nodal3d_jcp.pdf
+
+Columns: R0 = blocks at k = 0, nZ = |Z| at k = 0, out = outer iterations, inn = inner
+steps (all outer iterations), Nwt = bordered Newton steps in total (table column "Newton"),
+pol = polish steps (in Nwt), eta_hat / eta_1 = first inner output / after the first Newton
+step, gap0 = lambda^(0) - (lamt + f(0)), lf = first l with lambda^(l) > lamt + f(0), mono,
+minm = min_i h^3|v_i|^2: first inner phase; mt = def:Kth match with phi_K; cv = eta_ref < tol;
+times: setup = H + eigs, inner = partition + cut W + inner phases, refine = Newton, total.
+
+run_loop_3d end: 15-Dec-2026 09:32:23
